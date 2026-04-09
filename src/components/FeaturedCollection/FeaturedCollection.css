@@ -1,0 +1,21 @@
+.featured {
+  padding: 80px 0;
+  background-color: #fff;
+}
+
+.featured .section-title {
+  position: relative;
+  margin-bottom: 60px;
+}
+
+/* Subtle underline for the section title */
+.featured .section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 2px;
+  background-color: #000;
+}

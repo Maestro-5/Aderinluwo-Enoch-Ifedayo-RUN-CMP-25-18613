@@ -1,0 +1,23 @@
+.product-grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 30px; 
+  padding: 0 5%; 
+}
+
+.prod-img-container { 
+  height: 400px; 
+  overflow: hidden; 
+  background: #f4f4f4;
+}
+
+.product-image { 
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+  transition: transform 0.5s ease;
+}
+
+.product-image:hover {
+  transform: scale(1.05); 
+}

@@ -1,0 +1,5 @@
+.header { width: 100%; border-bottom: 1px solid #eee; }
+.top-bar { background: #000; color: #fff; text-align: center; padding: 5px; font-size: 0.8rem; letter-spacing: 1px; }
+.header-main { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; }
+.logo { font-size: 2rem; font-weight: 800; letter-spacing: 4px; }
+.header-icons span { margin-left: 20px; cursor: pointer; font-size: 0.9rem; }
